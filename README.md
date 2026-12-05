@@ -1,6 +1,6 @@
 # Olá, eu sou a Letícia Oliveira 👋
 
-**Data Analyst | SQL · Python · Power BI · BigQuery | Business Intelligence, Operações & Automação**
+**Analista de Dados | SQL · Python · Power BI · BigQuery | Business Intelligence, Operações & Automação**
 📍 Rio de Janeiro, Brasil
 
 Sou economista (graduação e mestrado pela UFRRJ) e trabalho com dados há mais de 4 anos,
