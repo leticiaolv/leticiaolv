@@ -34,7 +34,9 @@ Agora estou expandindo minha atuação de **análise de dados para ciência de d
 - Colocar modelos em produção com **Streamlit**
 
 ### 📊 Projetos
-> Portfólio em construção. Os primeiros projetos chegam em breve, com dados públicos brasileiros.
+| Projeto | Pergunta de negócio | Stack | Status |
+|---|---|---|---|
+| [Delivery Center](https://github.com/leticiaolv/delivery-center) | Onde uma operação de delivery ganha e perde dinheiro, e quais pedidos têm risco de cancelamento? | Python · SQL · Power BI · scikit-learn | 🚧 em andamento |
 
 ### 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/leticia-olvr/)
